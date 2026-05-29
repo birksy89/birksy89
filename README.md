@@ -1,7 +1,7 @@
 # Hello World 👋
 ### I'm Andrew, a Senior Full Stack Developer based in the UK 🇬🇧
 
-- 🔭 I work at **[2B](https://2b.co.uk)**
+- 🔭 I created **[2B](https://2b.co.uk)**
 
 - 🌱 I'm currently learning about **Tanstack Start & MCP Protocols**
 
